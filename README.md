@@ -1,4 +1,4 @@
-# 🎊 AI彩票预测系统 V4.1.0
+# 🎊 特码预测系统 V1.0
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
