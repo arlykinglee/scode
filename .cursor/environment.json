@@ -1,0 +1,17 @@
+{
+  "name": "AI Lottery Predictor (特码预测系统)",
+  "install": "pip3 install --no-input --user --upgrade -r .cursor/requirements-cloud.txt",
+  "terminals": [
+    {
+      "name": "prediction-service",
+      "command": "python3 main.py --mode service",
+      "description": "Runs the prediction system in service mode, exposing the realtime WebSocket server on port 8765."
+    }
+  ],
+  "ports": [
+    {
+      "name": "websocket",
+      "port": 8765
+    }
+  ]
+}
