@@ -304,7 +304,7 @@ class RealtimeStreamEngine:
     
     async def start_websocket_server(self, host: str = "localhost", port: int = 8765):
         """启动WebSocket服务器"""
-        async def handle_client(websocket, path):
+        async def handle_client(websocket, path=None):
             """处理WebSocket客户端连接"""
             self.websocket_clients.add(websocket)
             logger.info(f"WebSocket客户端连接: {websocket.remote_address}")
