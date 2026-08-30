@@ -15,6 +15,8 @@ import numpy as np
 import pandas as pd
 from abc import ABC, abstractmethod
 
+logger = logging.getLogger(__name__)
+
 # NLP和AI库导入
 try:
     import openai
@@ -50,8 +52,6 @@ try:
 except ImportError:
     SPACY_AVAILABLE = False
     spacy = None
-
-logger = logging.getLogger(__name__)
 
 
 class ConversationRole(Enum):
